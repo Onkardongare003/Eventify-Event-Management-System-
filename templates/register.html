@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block body %}
+  <section class="section contact-form">
+	<div class="container">
+		<div class="row">
+			<div class="col-12 mt-5">
+				<div class="section-title">
+					<h3>Register<span class="alternate">Here</span></h3>
+					<p>Join Eventify and make event management smarter and easier.</p>
+				</div>
+			</div>
+		</div>
+		<form action="#" class="row" method="post">
+            {% csrf_token %}
+			<div class="col-md-6">
+				<input type="text" class="form-control main" name="fname" id="fname" placeholder="First Name">
+			</div>
+			<div class="col-md-6">
+				<input type="text" class="form-control main" name="lname" id="lname" placeholder="Last Name">
+			</div>
+			<div class="col-md-6">
+				<input type="email" class="form-control main" name="username" id="username" placeholder="Email">
+			</div>
+			<div class="col-md-6">
+				<input type="password" class="form-control main" name="password" id="password" placeholder="Enter Password">
+			</div>
+			<div class="col-md-6">
+				<input type="password" class="form-control main" name="repassword" id="repassword" placeholder="Confirm Password">
+			</div>
+			<div class="col-md-6">
+				<input type="text" class="form-control main" name="phone" id="phone" placeholder="Phone">
+			</div>
+			<div class="col-12 text-center">
+				<button type="submit" class="btn btn-main-md">Register Here</button>
+			</div>
+		</form>
+	</div>
+</section>
+
+{% endblock body %}

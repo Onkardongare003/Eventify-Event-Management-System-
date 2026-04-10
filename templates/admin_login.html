@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block body %}
+  <section class="section contact-form">
+	<div class="container">
+		<div class="row">
+			<div class="col-12 mt-5">
+				<div class="section-title">
+					<h3>Admin <span class="alternate">Login</span></h3>
+					<p>Access your Admin dashboard to manage and organize events efficiently.</p>
+				</div>
+			</div>
+		</div>
+		<form action="#" class="row" method="post">
+            {% csrf_token %}
+			<div class="col-md-12">
+				<input type="email" class="form-control main" name="username" id="username" placeholder="Email">
+			</div>
+			<div class="col-md-12">
+				<input type="password" class="form-control main" name="password" id="password" placeholder="Enter Password">
+			</div>
+			<div class="col-12 text-center">
+				<button type="submit" class="btn btn-main-md">Login Here</button>
+			</div>
+		</form>
+	</div>
+</section>
+
+{% endblock body %}
